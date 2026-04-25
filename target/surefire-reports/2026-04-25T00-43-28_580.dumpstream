@@ -1,0 +1,5 @@
+# Created at 2026-04-25T00:43:29.917
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Eclipse\lab1-result\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
